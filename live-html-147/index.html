@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="./style.css">
+    <title>Chess Game</title>
+  </head>
+  <body>
+    <div class="peices">
+      <img alt="White rook on A1." src="./assets/peices/white_rook.png" row="1" column="a">
+      <img alt="White bishop on B1." src="./assets/peices/white_bishop.png" row="1" column="b">
+      <img alt="White knight on C1." src="./assets/peices/white_knight.png" row="1" column="c">
+      <img alt="White queen on D1." src="./assets/peices/white_queen.png" row="1" column="d">
+      <img alt="White king on E1." src="./assets/peices/white_king.png" row="1" column="e">
+      <img alt="White knight on F1." src="./assets/peices/white_knight.png" row="1" column="f">
+      <img alt="White bishop on G1." src="./assets/peices/white_bishop.png" row="1" column="g">
+      <img alt="White rook on H1." src="./assets/peices/white_rook.png" row="1" column="h">
+      <img alt="White pawn on A2." src="./assets/peices/white_pawn.png" row="2" column="a">
+      <img alt="White pawn on B2." src="./assets/peices/white_pawn.png" row="2" column="b">
+      <img alt="White pawn on C2." src="./assets/peices/white_pawn.png" row="2" column="c">
+      <img alt="White pawn on D2." src="./assets/peices/white_pawn.png" row="2" column="d">
+      <img alt="White pawn on E2." src="./assets/peices/white_pawn.png" row="2" column="e">
+      <img alt="White pawn on F2." src="./assets/peices/white_pawn.png" row="2" column="f">
+      <img alt="White pawn on G2." src="./assets/peices/white_pawn.png" row="2" column="g">
+      <img alt="White pawn on H2." src="./assets/peices/white_pawn.png" row="2" column="h">
+      <img alt="Black rook on A8." src="./assets/peices/black_rook.png" row="1" column="a">
+      <img alt="Black bishop on B8." src="./assets/peices/black_bishop.png" row="8" column="b">
+      <img alt="Black knight on C8." src="./assets/peices/black_knight.png" row="8" column="c">
+      <img alt="Black queen on D8." src="./assets/peices/black_queen.png" row="8" column="d">
+      <img alt="Black king on E8." src="./assets/peices/black_king.png" row="8" column="e">
+      <img alt="Black knight on F8." src="./assets/peices/black_knight.png" row="8" column="f">
+      <img alt="Black bishop on G8." src="./assets/peices/black_bishop.png" row="8" column="g">
+      <img alt="Black rook on H8." src="./assets/peices/black_rook.png" row="8" column="h">
+      <img alt="Black pawn on A7." src="./assets/peices/black_pawn.png" row="7" column="a">
+      <img alt="Black pawn on B7." src="./assets/peices/black_pawn.png" row="7" column="b">
+      <img alt="Black pawn on C7." src="./assets/peices/black_pawn.png" row="7" column="c">
+      <img alt="Black pawn on D7." src="./assets/peices/black_pawn.png" row="7" column="d">
+      <img alt="Black pawn on E7." src="./assets/peices/black_pawn.png" row="7" column="e">
+      <img alt="Black pawn on F7." src="./assets/peices/black_pawn.png" row="7" column="f">
+      <img alt="Black pawn on G7." src="./assets/peices/black_pawn.png" row="7" column="g">
+      <img alt="Black pawn on H7." src="./assets/peices/black_pawn.png" row="7" column="h">
+    </div>
+    <div class="board">
+      <div data-row="1" class="board__row">
+        <div data-column="a" class="board__row__square"></div>
+        <div data-column="b" class="board__row__square"></div>
+        <div data-column="c" class="board__row__square"></div>
+        <div data-column="d" class="board__row__square"></div>
+        <div data-column="e" class="board__row__square"></div>
+        <div data-column="f" class="board__row__square"></div>
+        <div data-column="g" class="board__row__square"></div>
+        <div data-column="h" class="board__row__square"></div>
+      </div>
+      <div data-row="2" class="board__row">
+        <div data-column="a" class="board__row__square"></div>
+        <div data-column="b" class="board__row__square"></div>
+        <div data-column="c" class="board__row__square"></div>
+        <div data-column="d" class="board__row__square"></div>
+        <div data-column="e" class="board__row__square"></div>
+        <div data-column="f" class="board__row__square"></div>
+        <div data-column="g" class="board__row__square"></div>
+        <div data-column="h" class="board__row__square"></div>
+      </div>
+      <div data-row="3" class="board__row">
+        <div data-column="a" class="board__row__square"></div>
+        <div data-column="b" class="board__row__square"></div>
+        <div data-column="c" class="board__row__square"></div>
+        <div data-column="d" class="board__row__square"></div>
+        <div data-column="e" class="board__row__square"></div>
+        <div data-column="f" class="board__row__square"></div>
+        <div data-column="g" class="board__row__square"></div>
+        <div data-column="h" class="board__row__square"></div>
+      </div>
+      <div data-row="4" class="board__row">
+        <div data-column="a" class="board__row__square"></div>
+        <div data-column="b" class="board__row__square"></div>
+        <div data-column="c" class="board__row__square"></div>
+        <div data-column="d" class="board__row__square"></div>
+        <div data-column="e" class="board__row__square"></div>
+        <div data-column="f" class="board__row__square"></div>
+        <div data-column="g" class="board__row__square"></div>
+        <div data-column="h" class="board__row__square"></div>
+      </div>
+      <div data-row="5" class="board__row">
+        <div data-column="a" class="board__row__square"></div>
+        <div data-column="b" class="board__row__square"></div>
+        <div data-column="c" class="board__row__square"></div>
+        <div data-column="d" class="board__row__square"></div>
+        <div data-column="e" class="board__row__square"></div>
+        <div data-column="f" class="board__row__square"></div>
+        <div data-column="g" class="board__row__square"></div>
+        <div data-column="h" class="board__row__square"></div>
+      </div>
+      <div data-row="6" class="board__row">
+        <div data-column="a" class="board__row__square"></div>
+        <div data-column="b" class="board__row__square"></div>
+        <div data-column="c" class="board__row__square"></div>
+        <div data-column="d" class="board__row__square"></div>
+        <div data-column="e" class="board__row__square"></div>
+        <div data-column="f" class="board__row__square"></div>
+        <div data-column="g" class="board__row__square"></div>
+        <div data-column="h" class="board__row__square"></div>
+      </div>
+      <div data-row="7" class="board__row">
+        <div data-column="a" class="board__row__square"></div>
+        <div data-column="b" class="board__row__square"></div>
+        <div data-column="c" class="board__row__square"></div>
+        <div data-column="d" class="board__row__square"></div>
+        <div data-column="e" class="board__row__square"></div>
+        <div data-column="f" class="board__row__square"></div>
+        <div data-column="g" class="board__row__square"></div>
+        <div data-column="h" class="board__row__square"></div>
+      </div>
+      <div data-row="8" class="board__row">
+        <div data-column="a" class="board__row__square"></div>
+        <div data-column="b" class="board__row__square"></div>
+        <div data-column="c" class="board__row__square"></div>
+        <div data-column="d" class="board__row__square"></div>
+        <div data-column="e" class="board__row__square"></div>
+        <div data-column="f" class="board__row__square"></div>
+        <div data-column="g" class="board__row__square"></div>
+        <div data-column="h" class="board__row__square"></div>
+      </div>
+    </div>
+  </body>
+<script>(async () => {const res = await fetch("/server-stream", {headers: {"Accept": "text/event-stream"}});for(const reader = res.body.getReader(); ;) {const { value, done } = await reader.read();const chunk = new TextDecoder().decode(value);if(chunk == "change") {console.log("Change?");window.location.reload();}}})();</script>
+</html>
+

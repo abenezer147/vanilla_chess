@@ -1,0 +1,51 @@
+:root {
+  --square-size: 96px;
+
+  --clr-square-dark: #67a2d2;
+  --clr-square-light: #dff1ff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  background-color: #111111;
+
+  display: grid;
+  place-content: center;
+
+  min-height: 100vh;
+}
+
+.board {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.board__row {
+  display: flex;
+}
+
+.board__row:nth-of-type(odd)
+.board__row__square:nth-of-type(even) {
+  background-color: var(--clr-square-light);
+}
+
+.board__row:nth-of-type(even)
+.board__row__square:nth-of-type(odd) {
+  background-color: var(--clr-square-light);
+}
+
+.board__row__square {
+  height: var(--square-size);
+  aspect-ratio: 1 / 1;
+
+  background-color: var(--clr-square-dark);
+}
+
